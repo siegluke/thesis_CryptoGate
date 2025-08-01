@@ -1,0 +1,20 @@
+{
+  "name": "cryptogatejavascript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@ironcorelabs/recrypt-node-binding": "file:../recrypt-node-binding",
+    "express": "^4.19.2",
+    "fabric-ca-client": "^2.2.20",
+    "fabric-network": "^1.4.20",
+    "node-fetch": "^3.3.2"
+  }
+}

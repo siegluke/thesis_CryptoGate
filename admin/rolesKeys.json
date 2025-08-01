@@ -1,0 +1,37 @@
+{
+    "rolesKeys": [
+      {
+        "role": "admin",
+        "secretKey": "5a57b2926a442d54adf8503ecc102746545478434ad44eccff743bbe5fd4f298",
+        "publicKey": {
+          "x": "6ce05c11f1685e7a4e63896ad74eaf72024cfadeaa8ced9d1c9f362d8700717ab",
+          "y": "4e934d854a8cd6b08ed0a908c2e7d6fe83100090ef3f11612ad696d12c5a88391"
+        },
+        "intermediaryKey": {
+          "secretKey": "458003f67d6ccea1bd8ad648ebf3c6d684deb144e9a0e0ca87bb4f40a649d88f",
+          "publicKey": {
+            "x": "1b41c55d82bb87c0396c95e62671c1ffb37eb00e1cefd2a8df06f0460b7fcebc",
+            "y": "654132598bf482fb807b2df66471fcdd8d481cc4af287b72b5c695e3da63d81e"
+          }
+        }
+      },
+      {
+        "role": "doctor",
+        "secretKey": "47e68d1c3a62942cf07eaa1039338da4c031628639adab231e1b76cceae8c4c0",
+        "publicKey": {
+          "x": "39dfd2f1630c86c9343d9fa24640da6284899f31d43c4664f3813e0e3e30ff8e",
+          "y": "3c52cf63cdbe3d16d195f8ab6238c1e2c2286f3bdfd7807d54e9e317cb31249e"
+        },
+        "signingPrivateKey": "b42a8984cd58eee446d7101f94fae8c03ee7d33a9909d04902cb9043a3264932e71abab1f8748ab453589a2a94a1fa59901443459cfb066dcf05d0767f616dfc",
+        "signingPublicKey": "e71abab1f8748ab453589a2a94a1fa59901443459cfb066dcf05d0767f616dfc",
+        "intermediaryKey": {
+          "secretKey": "322d629145512cd8f78fc405402ee29dde73f9280ed3a4184c7afb6f12d1d442",
+          "publicKey": {
+            "x": "8160d6f0a75ef3189bb7589ba6902f3d8c55fec603c1b9592fb1ca34d20c57f2",
+            "y": "4679db8927c27ec926e927dcea1432357557c949c309df860471b20ec580e44f"
+          }
+        }
+      }
+    ]
+  }
+  

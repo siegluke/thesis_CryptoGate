@@ -1,0 +1,12 @@
+{
+    "PDCKeys": [
+      {
+        "PDC": "PDCTreamentInformation",
+        "secretKey": "0124bef0412f297ea4c73ce2d25e673a45e4d61f9dd83cd5bb403c26575d37b2",
+        "publicKey": {
+          "x": "6c6848ffe3d0a1ee6ac40a6c3e9d17027351da89b72a15b4b97089874c12a94a",
+          "y": "7f1e4b70d24234ea120b4cf8eb89908d8adea67690b7e5ae76eb25b7606102f6"
+        }
+      }
+    ]
+  }
